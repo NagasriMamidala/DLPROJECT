@@ -2,7 +2,7 @@
 
 A comprehensive Retrieval-Augmented Generation (RAG) chatbot system designed for enterprise knowledge management. InfoFlow AI processes multiple document formats, creates intelligent embeddings, and provides accurate responses using OpenAI's GPT-4.
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```
 Frontend (React.js) ←→ Backend API (Spring Boot) ←→ AI Service (Python/LangChain)
@@ -10,16 +10,16 @@ Frontend (React.js) ←→ Backend API (Spring Boot) ←→ AI Service (Python/L
   Tailwind CSS           MySQL Database              Vector Store (FAISS)
 ```
 
-## ✨ Features
+##  Features
 
-- **Multi-format Document Support**: PDF, Word (.docx), and Text files
-- **Advanced RAG Architecture**: Uses LangChain + OpenAI embeddings
-- **Vector Database**: FAISS for fast similarity search
-- **Modern UI**: React with Tailwind CSS and responsive design
-- **Real-time Chat**: Interactive conversation interface
-- **Document Management**: Upload, process, and manage knowledge base
-- **Settings Dashboard**: Configure AI parameters and system settings
-- **Streamlit Admin**: Alternative testing interface included
+- Multi-format Document Support**: PDF, Word (.docx), and Text files
+- Advanced RAG Architecture**: Uses LangChain + OpenAI embeddings
+- Vector Database**: FAISS for fast similarity search
+- Modern UI**: React with Tailwind CSS and responsive design
+- Real-time Chat**: Interactive conversation interface
+- Document Management**: Upload, process, and manage knowledge base
+- Settings Dashboard**: Configure AI parameters and system settings
+- Streamlit Admin**: Alternative testing interface included
 
 ## 🛠️ Tech Stack
 
@@ -191,7 +191,7 @@ Import the API collection for testing:
 - Document processor health
 - Memory and disk usage
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -207,29 +207,25 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ### Common Issues
 
-**"OpenAI API key not found"**
+"OpenAI API key not found"
 ```bash
 export OPENAI_API_KEY="your_key_here"
 ```
 
-**"Vector store not initialized"**
+"Vector store not initialized"
 - Upload at least one document first
 - Check file format support
 - Verify OpenAI API connectivity
-
-**"Port already in use"**
+"Port already in use"
 ```bash
 lsof -ti:5000 | xargs kill -9  # Kill process on port 5000
 ```
 
-## 📞 Support
+##  Support
 
 For support and questions:
 - Check the integration guide: `integration-guide.md`
 - Review API documentation
 - Test with Streamlit interface first
 - Monitor logs for error details
-
----
-
-**InfoFlow AI** - Empowering enterprises with intelligent knowledge management through advanced RAG technology.
+InfoFlow AI- Empowering enterprises with intelligent knowledge management through advanced RAG technology.
